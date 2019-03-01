@@ -1,3 +1,5 @@
+![](https://imgur.com/M1p0Mgd.jpg)
+
 Welcome to the Elite_2Deep wiki!
 
 Setup:
