@@ -3,11 +3,15 @@
 Welcome to the Elite_2Deep wiki!
 # Elite_2Deep
 
+## I am not a (Python) programmer
+Then just download the game as a .exe from: https://drive.google.com/open?id=1-otbNO_9UiUVNWo3MMV3O0IBOv1tRNwx
+It has been tested on Windows 10 and Windows 7, and probably does not work on Mac, Linux or other OS.
+
 ## Setup
 Install Python 3.6.
 Use pip to install the modules pygame and numpy.
 There is also a requirements.txt with the pip freeze, which might work if you want to use that (not tested).
-The game has been tested on Windows 10, but should also work on other operating systems.
+The game has been tested on Windows 7 and 10, but should also work on other operating systems.
 
 In the repo directory, run "python Elite2Deep.py" to run the game.
 
