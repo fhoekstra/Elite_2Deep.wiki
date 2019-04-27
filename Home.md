@@ -4,10 +4,11 @@ Welcome to the Elite_2Deep wiki!
 # Elite_2Deep
 
 ## I am not a (Python) programmer
-Then just download the game as a .exe from: https://drive.google.com/open?id=1-otbNO_9UiUVNWo3MMV3O0IBOv1tRNwx
+Thenyou can just download the game as a .exe from: https://drive.google.com/open?id=1ICw7bXjCy0WFchsNQEyDddRKKYji-he1
 It has been tested on Windows 10 and Windows 7, and probably does not work on Mac, Linux or other OS.
+(If you are using Windows 10, it may warn you that the file is not signed as I am not paying 100s of euros a year for a certificate for this hobby project. You will have to either trust the file or use the setup instructions below to avoid the use of an executable.)
 
-## Setup
+## Setup for programmers/modders
 Install Python 3.6.
 Use pip to install the modules pygame and numpy.
 There is also a requirements.txt with the pip freeze, which might work if you want to use that (not tested).
@@ -24,6 +25,6 @@ The movement is almost Newtonian, except that there is a maximum translational a
 This means aiming is difficult.
 
 ## Customisability for artists
-Shipshapes are in shipshapes.py
-You can add your own. The format is a list of coordinates [(x1,y1), (x2,y2), ...]
-Which ship shapes are loaded into the game is determined in Elite2Deep.py Ctrl-F for the ship names and replace them with your custom shapes' names.
+Shipshapes are in assets -> shipshapes.py
+You can add your own. The format is (an array of) a list of coordinates [(x1,y1), (x2,y2), ...]
+Do not forget to add your shape to the list at the bottom of the document, use the same convention as the other entries there.
