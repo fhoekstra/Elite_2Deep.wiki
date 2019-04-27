@@ -1,4 +1,4 @@
-![](https://imgur.com/a/qT6mXpI.png)
+![](https://i.imgur.com/or3ZaQ1.png)
 
 Welcome to the Elite_2Deep wiki!
 # Elite_2Deep
